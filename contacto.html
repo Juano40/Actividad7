@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Etiqueta de encabezado de la página -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link rel="stylesheet" href="./assets/css/mediaQuery.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="validacion.js" defer></script>
+    <style>
+        body h1{
+            color: rgb(20, 85, 71); 
+            text-align: center;       
+        }
+         .btn{
+            background-color: rgb(123, 26, 26);
+            color: white;
+        }   
+    </style>
+</head>
+<!-- Etiqueta de cuerpo de la página -->
+<body>
+    <!-- Encabezado de la página con un título y un menú de navegación -->
+    <header>
+      <!-- Barra de navegación con enlaces a las secciones de la página con bootstrap -->
+      <nav class="navbar navbar-expand-lg bg-danger">
+        <div class="container my-4">
+          <a class="navbar-brand" href="#">Mi Primera Pagina</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse text-white" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="productos.html">Productos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contacto.html">Contacto</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <br>
+    <br>    
+    <h1 class="h1-container container mt5 col-md-2">Contacto</h1>
+
+    <div class="container col-md-3" id="liveAlertPlaceholder"></div>
+
+    <main class="main-container container mt-5 col-md-3 y-4 border">
+        <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="nombre" placeholder="Ingrese su nombre">
+        </div>
+        <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" id="correo" placeholder="name@example.com">
+        </div>
+        <div class="mb-3">
+            <label for="exampleFormControlTextarea1" class="form-label">Mensaje</label>
+            <textarea class="form-control" id="mensaje" rows="3"></textarea>
+        </div>
+        <button onclick="validarFormulario()" type="button" class="btn mb-3" id="liveAlertBtn">Enviar</button>
+
+    </main>
+    <!-- Pie de página con un mensaje de derechos reservados -->
+    <footer class="footer">
+        <p>Mi primera pagina &copy; 2026. Todos los derechos reservados.</p>
+    </footer>
+    
+</body>
+</html>
